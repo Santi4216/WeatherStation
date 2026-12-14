@@ -4,7 +4,15 @@ Desktop application for real-time monitoring of an ESP32-based weather station. 
 
 [![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![PyQt5](https://img.shields.io/badge/GUI-PyQt5-41CD52)](https://pypi.org/project/PyQt5/) [![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C)](https://www.espressif.com/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Interface preview
+## The station
+
+<img src="assets/station-photo.jpg" alt="The weather station set up outdoors on a tripod" width="450">
+
+[![Original application connected to the station](assets/station-demo.gif)](assets/station-demo.mp4)
+
+*Original v1.0 application running on the physical station during a WiFi range test (laptop indoors, station outdoors). The temperature sensor was disconnected in this recording. Click the animation to watch the full video (no audio).*
+
+## Interface preview (v2.0)
 
 <img src="assets/interface-preview.png" alt="Weather station interface rendered with simulated data" width="450">
 
