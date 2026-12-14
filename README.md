@@ -6,7 +6,7 @@ Desktop application for real-time monitoring of an ESP32-based weather station. 
 
 ## Interface preview
 
-<img src="assets/interface-preview.png" alt="Weather station interface rendered with simulated data" width="800">
+<img src="assets/interface-preview.png" alt="Weather station interface rendered with simulated data" width="450">
 
 *Screenshot rendered with **simulated** data (no station connected). The sensor icons are omitted because it was rendered on a machine without an emoji font. You can render your own with `python diagnostics/render_preview.py`.*
 
