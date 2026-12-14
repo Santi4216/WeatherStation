@@ -6,9 +6,12 @@ Desktop application for real-time monitoring of an ESP32-based weather station. 
 
 ## The station
 
-<img src="assets/station-photo.jpg" alt="The weather station set up outdoors on a tripod" width="450">
-
-[![Original application connected to the station](assets/station-demo.gif)](assets/station-demo.mp4)
+<table>
+  <tr>
+    <td><img src="assets/station-photo.jpg" alt="The weather station set up outdoors on a tripod" height="420"></td>
+    <td><a href="assets/station-demo.mp4"><img src="assets/station-demo.gif" alt="Original application connected to the station" height="420"></a></td>
+  </tr>
+</table>
 
 *Original v1.0 application running on the physical station during a WiFi range test (laptop indoors, station outdoors). The temperature sensor was disconnected in this recording. Click the animation to watch the full video (no audio).*
 
