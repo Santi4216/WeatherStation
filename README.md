@@ -12,7 +12,7 @@ Desktop application for real-time monitoring of an ESP32-based weather station. 
 
 ## Context and individual contribution
 
-This was an academic project of the *Sensors and Laboratory* course at Universidad Militar Nueva Granada, developed by a team of three (see [Credits](#credits)).
+This was an academic project of the *Sensors and Laboratory* course at Universidad Militar Nueva Granada, developed by a team of three (see [Credits](#credits)). The original project was demonstrated working on the physical station.
 
 **My contribution (David Santiago García Suárez):** I designed and developed the software: the ESP32 firmware, the HTTP API and the whole PyQt5 desktop application, including data visualization, statistics, alarm handling and export. I also helped with the characterization and physical testing of the sensors and took part in the electronics. My teammates took the lead on the physical assembly of the station.
 
