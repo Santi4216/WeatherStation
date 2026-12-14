@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+exports/
+*.log
+
+# WiFi credentials for the firmware (copy secrets.example.h to secrets.h)
+firmware/**/secrets.h

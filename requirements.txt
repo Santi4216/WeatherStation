@@ -1,0 +1,6 @@
+PyQt5
+pyqtgraph
+numpy
+requests
+# Optional: audible alarms (needs your own assets/alarm.wav)
+# pygame
